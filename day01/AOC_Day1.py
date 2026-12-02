@@ -3,7 +3,7 @@
 from collections import Counter
 
 crates = ""
-with open("day1.txt", "r") as file:
+with open("day01/day1.txt", "r") as file:
     crates = file.read()
 
 crates = crates.splitlines()
